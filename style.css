@@ -1,0 +1,14 @@
+.caixatexto{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.link{
+    display: flex;
+    justify-content: right;
+    gap: 10px;
+}
+.enviar{
+    display: flex;
+    bottom: 100px;
+}
